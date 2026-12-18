@@ -1,5 +1,10 @@
 
-# Dependencies
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Node.js dependencies
 node_modules/
 **/node_modules/
 
@@ -7,27 +12,36 @@ node_modules/
 dist/
 build/
 target/
+**/target/
 coverage/
 
-# Environment variables and secrets
-.env
-.env.*
-!.env.example
-
-# IDE and editor
-.vscode/
-.idea/
+# Puppeteer browser cache
+.puppeteer-cache/
+**/.puppeteer-cache/
 
 # Logs
 *.log
 npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# IDE files
+.idea/
+.vscode/
+*.iml
 
 # Operating system
 .DS_Store
 Thumbs.db
 
 # Java
-*.class
+.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache
+.apt_generated
+.factorypath
 
-# Generated reports
-reports/generated/
+# Maven wrapper
+.mvn/wrapper/maven-wrapper.jar
